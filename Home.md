@@ -12,17 +12,17 @@ Exemples:
 > 
 > ---
 > 
-> # 1. Parameters
+> # 1. Paramètres
 > 
-> ## 1.1. Physical Attributes
+> ## 1.1. Attributs physiques
 > ---
-> ##### The following represent a vehicle's physical proportions in the game.
+> ##### LES ÉLÉMENTS SUIVANTS REPRÉSENTENT LES PROPORTIONS PHYSIQUES DU VÉHICULE DANS LE JEU.
 > ---
-> ### handlingName
+> ### HANDLINGNAME
 > 
-> Used by the vehicles.meta, to identify the handling line of the particular vehicle.
-> * Any text no more than 14 characters can be used. The Vanilla vehicles use uppercase letters by default. 
-> Example: ADDER, DINGHY
+> Utilisé par les véhicules.meta, pour identifier la ligne de manutention du véhicule particulier.
+> * Tout texte ne dépassant pas 14 caractères peut être utilisé. Les véhicules Vanilla utilisent des lettres majuscules par défaut. 
+>Exemple: ADDER, DINGHY
 > 
 > ### fMass
 > 
