@@ -152,7 +152,7 @@ Bateaux exclus.
 > * Les valeurs comprises entre 0,1 et 0,2 simuleront un **empattement long**. 
 > * Les valeurs autour de 0,75 et au-dessus deviendront extrêmement rapides. Des valeurs plus élevées entraîneront une rotation facile du véhicule.
 > 
-> ## 1.3. Wheel Traction
+> ## 1.3. Traction des roues
 > ---
 > Les attributs suivants décrivent le comportement du véhicule dans les virages, les accélérations et les décélérations, etc.
 > 
@@ -160,129 +160,129 @@ Bateaux exclus.
 > 
 > ### fTractionCurveMax
 > 
-> Cornering grip of the vehicle as a multiplier of the tire surface friction.
+> Prise en virage du véhicule comme multiplicateur du frottement à la surface du pneu.
 > 
 > #### fTractionCurveMin
 > 
-> Accelerating/braking grip of the vehicle as a multiplier of the tire surface friction.
+> Accélération / freinage du véhicule comme multiplicateur du frottement à la surface du pneu.
 > 
 > ### fTractionCurveLateral
-> Shape of lateral traction curve.
+> Forme de la courbe de traction latérale.
 > 
 > ### fTractionSpringDeltaMax
-> This value determines at what distance **above the ground** the car will **lose traction.**
+> Cette valeur détermine à quelle distance **au-dessus du sol** la voiture **perdra de la traction.**
 > 
 > ### fLowSpeedTractionLossMult
-> How much traction is reduced at low speed. 
-> * 0.0 means normal traction. It affects mainly car burnout when pressing gas (W/UP). 
-> * Decreasing value will cause less burnout, less sliding at start. 
-> * Higher value will cause more burnout.
+> Combien de traction est réduite à basse vitesse. 
+> * 0.0 signifie traction normale. Il affecte principalement l’épuisement des voitures lors de l’application de gaz (W/UP).. 
+> * Une valeur décroissante entraînera moins d'épuisement professionnel, moins de glissement au démarrage. 
+> * Une valeur plus élevée provoquera plus d'épuisement professionnel.
 > 
 > ### fCamberStiffnesss
-> This value modify the grip of the car when you're **drifting**. 
-> * More than 0 make the car sliding on the same angle you're drifting. 
-> * Less than 0 make your car oversteer 
-> **Not recommended to modify it for grip.**
+> Cette valeur modifie l'adhérence de la voiture lorsque vous **dérivez**. 
+> * Plus de 0 font glisser la voiture sur le même angle que vous dérivez. 
+> * Moins de 0 rend votre voiture survireuse. 
+> **Il n'est pas recommandé de la modifier pour une meilleure adhérence**
 > 
 > ### fTractionBiasFront
-> Determines the distribution of traction from front to rear.
+> Détermine la répartition de la traction de l'avant vers l'arrière.
 > 
-> Values:  0.01 - 0.99. 
-> * 0.01 = only rear axle has traction. 
-> * 0.99 = only front axle has traction. 
-> * 0.5 = both axles have equal traction. 
-> * Entering a value of 0.0 or 1.0 causes the vehicle to have no traction.
+> Valeurs: 0,01 - 0,99. 
+> * 0,01 = seul l'essieu arrière a une traction. 
+> * 0,99 = seul l'essieu avant a une traction. 
+> * 0,5 = les deux essieux ont une traction égale. 
+> * Si vous entrez une valeur de 0,0 ou 1,0, le véhicule n'aura aucune traction.
 > 
 > ### fTractionLossMult
-> Affects how much grip is changed when driving on asphalt and mud 
-> * Higher values make the car less responsive and prone to sliding.
+> Affecte la quantité d'adhérence modifiée lors de la conduite sur de l'asphalte et de la boue 
+> * Des valeurs plus élevées rendent la voiture moins réactive et encline à glisser.
 > 
 > ## 1.4. Suspension
 > ---
-> The following attributes determine a vehicle's system of springs and shock absorbers. 
+> Les attributs suivants déterminent le système de ressorts et d’amortisseurs d’un véhicule. 
 > 
 > ---
 > 
 > ### fSuspensionForce
-> Affects how strong suspension is.
-> 1/(Force × Wheels) = Lower limit for zero force at full extension.
+> Affecte la force de la suspension.
+> 1 / (Force × Wheels) = Limite inférieure pour une force nulle en pleine extension.
 > 
 > ### fSuspensionCompDamp
 > 
-> Damping during strut compression.
+> Amortissement lors de la compression de la jambe de force.
 > 
-> * Bigger values = stiffer.
+> * Plus grandes valeurs = plus rigide.
 > 
 > ### fSuspensionReboundDamp
-> Damping during strut rebound. 
-> *  Bigger values = stiffer.
+> Amortissement lors du rebond de la jambe de force. 
+> *  Plus grandes valeurs = plus rigide.
 > 
-> *What the hell is this about? Read [this](https://en.wikipedia.org/wiki/Shock_absorber) and [this](https://en.wikipedia.org/wiki/Suspension_(vehicle)) and maybe [this](https://en.wikipedia.org/wiki/Strut).*
+> *Qu'est-ce que c'est que ça? Lisez [this](https://en.wikipedia.org/wiki/Shock_absorber) et [this](https://en.wikipedia.org/wiki/Suspension_(vehicle)) et peut-être [this](https://en.wikipedia.org/wiki/Strut).*
 > 
 > ### fSuspensionUpperLimit 
-> ##### and 
+> ##### et 
 > ### fSuspensionLowerLimit
 > 
-> *Visual limit* of how far can wheels move up / down from original position.
+> * Limite visuelle de la distance entre les roues et leur position d'origine.
 > 
 > ### fSuspensionRaise
-> The amount that the suspension raises the body off the wheels. 
+> Le montant que la suspension soulève le corps des roues. 
 > 
 > ### fSuspensionBiasFront
 > 
-> This value determines which suspension is **stronger**, front or rear. 
-> * If value is above 0.50 then front is stiffer, when below, rear is stiffer.
+> Cette valeur détermine quelle suspension est la **plus forte**, avant ou arrière. 
+> * Si la valeur est supérieure à 0,50 alors l'avant est plus raide, quand en dessous, l'arrière est plus raide.
 > 
 > ### fAntiRollBarForce
 > 
-> Larger Numbers = less body roll.
+> Plus grand nombre = moins de roulis.
 > 
 > ### fAntiRollBarBiasFront
-> The bias between front and rear for the anti-roll bar
+> Le biais entre l'avant et l'arrière pour la barre anti-roulis
 > 
-> * 0 = front 
-> * 1 = rear
+> * 0 = avant 
+> * 1 = arrière
 > 
 > ### fRollCentreHeightFront
 >  
-> * Larger Numbers = less rollovers.
+> * Plus grand nombre = moins de rollovers.
 > 
-> Values: (Recommended) -0.15 to 0.15.
+> Valeurs: (Recommandé) -0.15 à 0.15.
 > 
 > ### fRollCentreHeightRear
-> This value modify the weight transmission during an acceleration between the front and rear. *high positive value can make your car able to do wheelies.* 
-> * Larger Numbers = less rollovers.
+> Cette valeur modifie la transmission du poids lors d'une accélération entre l'avant et l'arrière. *haute valeur positive peut rendre votre voiture capable de faire des wheelies.* 
+> * Plus grand nombre = moins de rollovers.
 > 
-> Values: (Recommended) -0.15 to 0.15.
+> Valeurs: (Recommandé) -0.15 à 0.15.
 > 
-> 1.5 Damage.
+> 1.5 Dommages.
 > ---
 > 
 > ### fCollisionDamageMult
-> Multiplies the game's calculation of damage to the vehicle by collision.
+> Multiplie le calcul des dommages causés au véhicule par collision.
 > 
 > 
 > ### fWeaponDamageMult
-> Multiplies the game's calculation of damage to the vehicle by weapons.
+> Multiplie le calcul des dommages causés au véhicule par les armes.
 > 
 > 
 > ### fDeformationDamageMult
-> Multiplies the game's calculation of deformation damage.
+> Multiplie le calcul des dégâts de déformation du jeu.
 > 
-> fEngineDamageMult
-> Multiplies the game's calculation of damage to the engine, causing explosion or engine failure.
+> ### fEngineDamageMult
+> Multiplie le calcul des dommages causés au moteur par le jeu, provoquant une explosion ou une panne moteur.
 > 
-> * Values for the above four:  0.0 - 10.0.
+> * Valeurs pour les quatre ci-dessus: 0.0 - 10.0.
 > 
-> fPetrolTankVolume
+> ### fPetrolTankVolume
 > 
-> Amount of petrol that will leak after damaging a  vehicle's tank.
+> Quantité d'essence qui coulera après avoir endommagé le réservoir d'un véhicule.
 > 
-> fOilVolume
+> ### fOilVolume
 > 
-> Amount of oil. 
+> Quantité d'huile. 
 > 
-> ## 1.6. Misc.
+> ## 1.6. Divers.
 > ---
 > 
 > ### fSeatOffsetDistX
