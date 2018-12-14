@@ -96,18 +96,19 @@ Bateaux exclus.
 > * Les valeurs supérieures à 1.0 produiront plus de force motrice. 
 > 
 > ### fDriveInertia
-> Describes how fast an engine will rev. 
+> Décrit à quelle vitesse un moteur va tourner. 
 > 
-> Values: 0.01 - 2.0. 
-> * Default value is 1.0, (or no modification of drive intertia). 
-> * Bigger values = quicker Redline (maximum engine speed) 
+> Valeurs: 0.01 - 2.0. 
+> * La valeur par défaut est 1.0 (ou aucune modification de l'intertia du lecteur). 
+> * Plus grandes valeurs = Redline plus rapide (vitesse maximale du moteur) 
 > 
 > ### fClutchChangeRateScaleUpShift
-> Clutch speed multiplier on **up** shifts. 
-> * Bigger numbers = faster shifts.
+> Multiplicateur de vitesse d'embrayage lors des changements de rapports. 
+> * Plus grand nombre = changements plus rapides.
 > 
 > ### fClutchChangeRateScaleDownShift
-> Clutch speed multiplier on **down** shifts. 
+> CMultiplicateur de vitesse d'embrayage en **rétrogradation**.
+> 
 > * Bigger numbers = faster shifts
 > ### InitialDriveMaxFlatVel
 > 
