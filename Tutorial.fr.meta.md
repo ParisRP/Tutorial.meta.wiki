@@ -610,4 +610,4 @@ Bateaux exclus.
 > ---
 > ---
 > ### CE FIL N'EST PAS TERMINÉ À 100%. S'IL VOUS PLAÎT AIDEZ-MOI À LE COMPLÉTER.
-
+> ### Notre [Discord](https://discord.gg/UZgZw9f)
