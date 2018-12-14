@@ -49,13 +49,13 @@ Bateaux exclus.
 > 
 > ### vecCentreOfMassOffset
 > 
-> Shifts the center of gravity in meters from side to side.
+> Décale le centre de gravité en mètres d’un côté à l’autre.
 > 
-> Values:
-> (0 means that the center of gravity will be in the center of the vehicle.)
-> * X:  -10.0 to 10.0. Positive values move the center of gravity **right**.
-> * Y:  -10.0 to 10.0. Positive values move the center of gravity **forwards**.
-> * Z:  -10.0 to 10.0. Positive values move the center of gravity **upwards**. 
+> Valeurs:
+> (0 signifie que le centre de gravité sera au centre du véhicule.)
+> * X: -10,0 à 10,0. Les valeurs positives déplacent le centre de gravité vers la **droite**.
+> * Y: -10,0 à 10,0. Les valeurs positives déplacent le centre de gravité vers **l'avant**.
+> * Z: -10,0 à 10,0. Les valeurs positives déplacent le centre de gravité vers le **haut**. 
 > 
 > ### vecInertiaMultiplier
 > *I have no idea what this means, if someone knows, please let me know.*
