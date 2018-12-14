@@ -139,22 +139,22 @@ Bateaux exclus.
 > * Des valeurs comprises entre 0,51 et 0,99 signifient que les essieux avant recevront plus de force de freinage que les essieux arrière.
 > 
 > ### fHandBrakeForce
-> *Un autre évident. Puissance de freinage du frein à main. 
+> Un autre évident. Puissance de freinage du frein à main. 
 > * Plus grand nombre = freinage plus difficile. 
 > Valeurs: 0.0 ou plus.
 > 
 > ### fSteeringLock
-> This multiplies the game's calculation of the **angle of the steer wheel** will turn while at full turn. 
-> Steering lock is directly related to over/under-steer.
+> Cela multiplie le calcul du jeu de **l' angle de la roue directrice** qui tourne à plein tour. 
+> Le verrouillage de la direction est directement lié à la direction excessive ou insuffisante.
 > 
-> Values: 
->  0.01 and above. 
-> * Values between 0.1 - 0.2 will simulate a **long wheelbase**. 
-> * Values around 0.75 and above will turn extremely fast. Higher values will cause the vehicle to spin out easily.
+> Valeurs:  
+>  0.01 et plus. 
+> * Les valeurs comprises entre 0,1 et 0,2 simuleront un **empattement long**. 
+> * Les valeurs autour de 0,75 et au-dessus deviendront extrêmement rapides. Des valeurs plus élevées entraîneront une rotation facile du véhicule.
 > 
 > ## 1.3. Wheel Traction
 > ---
-> The following attributes describe how the vehicle will behave when cornering, accelerating and decelerating etc.
+> Les attributs suivants décrivent le comportement du véhicule dans les virages, les accélérations et les décélérations, etc.
 > 
 > ---
 > 
