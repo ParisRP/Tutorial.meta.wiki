@@ -288,68 +288,68 @@ Bateaux exclus.
 > ### fSeatOffsetDistX
 > 
 > 
-> Value: Driver > passenger
+> Valeur: conducteur> passager
 > ### fSeatOffsetDistY
 > 
-> Value: Trunk > hood
+> Valeur: coffre> capuche
 > ### fSeatOffsetDistZ
 > 
-> Value: Undercarriage > roof
+> Valeur: train de roulement> toit
 > 
 > ### nMonetaryValue
-> Not sure.
+> Pas certain.
 > 
 > ### strModelFlags
 > 
-> The following are written in HEX. 
-> Rightmost digit is the first one.
+> Les éléments suivants sont écrits en HEX. 
+> Le chiffre le plus à droite est le premier.
 > 
-> Example:
+> Exemple:
 > <strModelFlags>20840018</strModelFlags>
 > 
 > Digit | 1 | 2| 4| 8
 > --- | --- | --- | --- | ---
-> 1st | IS_VAN | IS_BUS | IS_LOW | IS_BIG
-> 2nd | ABS_STD | ABS_OPTION | ABS_ALT_STD |  ABS_ALT_OPTION
-> 3rd | NO_DOORS | TANDEM_SEATS | SIT_IN_BOAT | HAS_TRACKS
-> 4th  | NO_EXHAUST | DOUBLE_EXHAUST | NO1FPS_LOOK_BEHIND | CAN_ENTER_IF_NO_DOOR
-> 5th | AXLE_F_TORSION | AXLE_F_SOLID | AXLE_F_MCPHERSON | ATTACH_PED_TO_BODYSHELL
-> 6th | AXLE_R_TORSION |  AXLE_R_SOLID | AXLE_R_MCPHERSON | DONT_FORCE_GRND_CLEARANCE
-> 7th | DONT_RENDER_STEER | NO_WHEEL_BURST | INDESTRUCTIBLE | DOUBLE_FRONT_WHEELS
-> 8th  | RC | DOUBLE_RWHEELS | MF_NO_WHEEL_BREAK | IS_HATCHBACK
+> 1er | IS_VAN | IS_BUS | IS_LOW | IS_BIG
+> 2ème | ABS_STD | ABS_OPTION | ABS_ALT_STD |  ABS_ALT_OPTION
+> 3ème | NO_DOORS | TANDEM_SEATS | SIT_IN_BOAT | HAS_TRACKS
+> 4ème  | NO_EXHAUST | DOUBLE_EXHAUST | NO1FPS_LOOK_BEHIND | CAN_ENTER_IF_NO_DOOR
+> 5ème | AXLE_F_TORSION | AXLE_F_SOLID | AXLE_F_MCPHERSON | ATTACH_PED_TO_BODYSHELL
+> 6ème | AXLE_R_TORSION |  AXLE_R_SOLID | AXLE_R_MCPHERSON | DONT_FORCE_GRND_CLEARANCE
+> 7ème | DONT_RENDER_STEER | NO_WHEEL_BURST | INDESTRUCTIBLE | DOUBLE_FRONT_WHEELS
+> 8ème  | RC | DOUBLE_RWHEELS | MF_NO_WHEEL_BREAK | IS_HATCHBACK
 > 
 > ### strHandlingFlags
-> The following are written in HEX. 
-> Rightmost digit is the first one.
-> Example: <strHandlingFlags>400000</strHandlingFlags>
+> Les éléments suivants sont écrits en HEX.  
+> Le chiffre le plus à droite est le premier.  
+> Exemple: <strHandlingFlags>400000</strHandlingFlags>
 > 
 > Digit | 1 | 2| 4| 8
 > --- | --- | --- | --- | ---
-> 1st |  SMOOTH_COMPRESN | REDUCED_MOD_MASS |  | 
-> 2nd  | NO_HANDBRAKE | STEER_REARWHEELS | HB_REARWHEEL_STEER | STEER_ALL_WHEELS
-> 3rd | FREEWHEEL_NO_GAS | NO_REVERSE |  |  STEER NO WHEELS
-> 4th | CVT | ALT_EXT_WHEEL_BOUNDS_BEH | DONT_RAISE_BOUNDS_AT_SPEED | 
-> 5th | LESS_SNOW_SINK | TYRES_CAN_CLI |  | 
-> 6th | OFFROAD_ABILITY | OFFROAD_ABILITY2 |  HF_TYRES_RAISE_SIDE_IMPACT_THRESHOLD | 
-> 7th | ENABLE_LEAN | HEAVYARMOUR |  | ARMOURED
-> 8th  | SELF_RIGHTING_IN_WATER | IMPROVED_RIGHTING_FORCE
+> 1er |  SMOOTH_COMPRESN | REDUCED_MOD_MASS |  | 
+> 2ème  | NO_HANDBRAKE | STEER_REARWHEELS | HB_REARWHEEL_STEER | STEER_ALL_WHEELS
+> 3ème | FREEWHEEL_NO_GAS | NO_REVERSE |  |  STEER NO WHEELS
+> 4ème | CVT | ALT_EXT_WHEEL_BOUNDS_BEH | DONT_RAISE_BOUNDS_AT_SPEED | 
+> 5ème | LESS_SNOW_SINK | TYRES_CAN_CLI |  | 
+> 6ème | OFFROAD_ABILITY | OFFROAD_ABILITY2 |  HF_TYRES_RAISE_SIDE_IMPACT_THRESHOLD | 
+> 7ème | ENABLE_LEAN | HEAVYARMOUR |  | ARMOURED
+> 8ème  | SELF_RIGHTING_IN_WATER | IMPROVED_RIGHTING_FORCE
 > 
 > ### strDamageFlags
 > 
-> Mentioned doors will be unbreakable.
-> The following are written in HEX. 
-> Rightmost digit is the first one.
+> Les portes mentionnées seront incassables. 
+> Les éléments suivants sont écrits en HEX.  
+> Le chiffre le plus à droite est le premier.
 > 
 > Example: <strDamageFlags>20</strDamageFlags>
 > 
 > Digit | 1 | 2| 4| 5
 > --- | --- | --- | --- | ---
-> 1st | DRIVER_SIDE_FRONT_DOOR | DRIVER_SIDE_REAR_DOOR | DRIVER_PASSENGER_SIDE_FRONT_DOOR | DRIVER_PASSENGER_SIDE_REAR_DOOR
-> 2st  | BONNET | BOOT |  |  | 
+> 1er | DRIVER_SIDE_FRONT_DOOR | DRIVER_SIDE_REAR_DOOR | DRIVER_PASSENGER_SIDE_FRONT_DOOR | DRIVER_PASSENGER_SIDE_REAR_DOOR
+> 2ème  | BONNET | BOOT |  |  | 
 > 
 > ### AIHandling
 > 
-> There are 4 profiles, which AI use when driving the vehicle.
+> Il y a 4 profils que l'IA utilise pour conduire le véhicule.
 > 
 > * AVERAGE
 > * CRAP
@@ -359,9 +359,9 @@ Bateaux exclus.
 > 
 > # 2. SubHandlingData
 > 
-> Use 3 different sub handling data items. Set type to "NULL", to leave items blank.
+> Utilisez 3 éléments de données de sous-traitement différents. Définissez le type sur "NULL" pour laisser les éléments vides.
 > 
-> Example of a vehicle with no SubHandlingData:
+> Exemple de véhicule sans SubHandlingData:
 > 
 > <SubHandlingData>
 >         <Item type="NULL" />
@@ -371,7 +371,7 @@ Bateaux exclus.
 > 
 > ### 2.1. CBoatHandlingData
 > 
-> I don't know what *all* these lines represent, I'll add the description when I found it.
+> Je ne sais pas ce que toutes ces lignes représentent, je vais ajouter la description quand je l'ai trouvée.
 > 
 > #### fBoxFrontMult
 > #### fBoxRearMult
@@ -384,9 +384,9 @@ Bateaux exclus.
 > #### fAquaplanePushWaterApply
 > #### fRudderForce
 > #### fRudderOffsetSubmerge
-> * Vertical offset of the propeller from bone when determining if submerged or not.
+> * Décalage vertical de l'hélice par rapport à l'os pour déterminer s'il est immergé ou non.
 > #### fRudderOffsetForce
-> * The vertical offset of the propeller from bone when force applied.
+> * Le décalage vertical de l'hélice par rapport à l'os lorsque la force est appliquée.
 > 
 > #### fRudderOffsetForceZMult
 > #### fWaveAudioMult
@@ -397,7 +397,7 @@ Bateaux exclus.
 > #### fKeelSphereSize
 > #### fPropRadius
 > #### fLowLodAngOffset
-> * The angular offset from vertical when boat sits on calm water.
+> * Le décalage angulaire de la verticale lorsque le bateau est assis sur une eau calme.
 > 
 > #### fLowLodDraughtOffset
 > #### fImpellerOffset
@@ -431,39 +431,39 @@ Bateaux exclus.
 > 
 > ### 2.3. CFlyingHandlingData
 > 
-> Used for aircraft that use multiple flight modes.
-> Example: Hydra.
+> Utilisé pour les aéronefs utilisant plusieurs modes de vol.
+> Exemple: Hydra.
 > 
 > #### fThrust
-> The power of the engines. 
-> * The higher the value, the faster aircraft will be.
+> La puissance des moteurs. 
+> * Plus la valeur est élevée, plus l'avion sera rapide.
 > 
 > #### fThrustFallOff
-> * How much time it takes for engine to go idle.
+> * Combien de temps le moteur met-il à tourner au ralenti?
 > 
 > #### fThrustVectoring
 > #### fYawMult
 > #### fYawStabilise
 > #### fSideSlipMult
-> * Side rudder force.
+> * Force de gouverne latérale.
 > 
 > #### fRollMult
 > #### fRollStabilise
 > #### fPitchMult
 > #### fPitchStabilise
 > #### fFormLiftMult
-> * Base lift factor that’s independent from wing’s attack angle.
+> * Facteur de portance de base indépendant de l'angle d'attaque de l'aile.
 > 
 > #### fAttackLiftMult
-> * Lift factor of the wing’s attack angle while rising.
+> * Facteur de portance de l'angle d'attaque de l'aile lors de la montée.
 > 
 > #### fAttackDiveMult
-> * Lift factor of the wing’s attack angle while diving.
+> * Facteur de portance de l'angle d'attaque de l'aile en plongée.
 > 
 > #### fGearDownDragV
 > #### fGearDownLiftMult
 > #### fWindMult
-> * Wind influence.
+> * Influence du vent.
 > 
 > #### fMoveRes
 > #### vecTurnRes
@@ -473,22 +473,22 @@ Bateaux exclus.
 > #### fGearDoorRearOpen2
 > #### fGearDoorRearMOpen
 > #### fTurublenceMagnitudeMax
-> * Maximum turbulence magnitude of Sine wave motion simulation.
+> * Amplitude de turbulence maximale de la simulation de mouvement d'onde sinusoïdale.
 > 
 > #### fTurublenceForceMulti
-> * Multiplier of Turbulence vertical force.
+> * Multiplicateur de force verticale Turbulence.
 > 
 > #### fTurublenceRollTorqueMulti
-> * Multiplier of Turbulence y axis force.
+> * Multiplicateur de la force de turbulence sur l’axe y.
 > 
 > #### fTurublencePitchTorqueMulti
-> * Multiplier of Turbulence x axis force.
+> * Multiplicateur de force de turbulence l'axe x.
 > 
 > #### fBodyDamageControlEffectMult
-> * Control noise factor contributed from plane damage.
+> * Facteur de bruit de contrôle lié aux dommages subis par l'avion.
 > 
 > #### fInputSensitivityForDifficulty
-> * Control noise factor contributed from pilot driving skills.
+> * Facteur de bruit de contrôle lié aux compétences de conduite du pilote.
 > 
 > #### fOnGroundYawBoostSpeedPeak
 > #### fOnGroundYawBoostSpeedCap
@@ -497,47 +497,47 @@ Bateaux exclus.
 > ---
 > #### handlingType
 > 
-> * HANDLING_TYPE_FLYING - Normal Flying method of an aircraft.
-> * HANDLING_TYPE_VERTICAL_FLYING - VTOL mode.
+> * HANDLING_TYPE_FLYING - Méthode de vol normale d'un avion.
+> * HANDLING_TYPE_VERTICAL_FLYING - Mode VTOL.
 > 
 > ### 2.4. CVehicleWeaponHandlingData
 > ---
-> Up to 3 weapons usable per vehicle. *(Confirmation needed)*
-> Vehicle Weapon name available **weapons.meta**.
-> The following is a list of available weapons.
+> Jusqu'à 3 armes utilisables par véhicule. *(Confirmation requise)*
+> Nom de l'arme du véhicule disponible avec les **weapons.meta**.
+> Ce qui suit est une liste des armes disponibles.
 > 
-> *The description needs confirmation.*
+> *La description nécessite une confirmation.*
 > 
 > Weapon | Description
 > --- | ---
-> VEHICLE_WEAPON_TANK | The main cannon used in The Rhino.
+> VEHICLE_WEAPON_TANK | Le canon principal utilisé dans The Rhino.
 > VEHICLE_WEAPON_SPACE_ROCKET | 
 > VEHICLE_WEAPON_PLANE_ROCKET  | 
-> VEHICLE_WEAPON_PLAYER_LASER  | The Lazer's cannons.
-> VEHICLE_WEAPON_ENEMY_LASER  | Missiles used in NPC Lazers?
+> VEHICLE_WEAPON_PLAYER_LASER  | Les canons du lazer.
+> VEHICLE_WEAPON_ENEMY_LASER  | Missiles utilisés dans les NPC Lazers?
 > VEHICLE_WEAPON_PLAYER_BULLET  | 
 > VEHICLE_WEAPON_PLAYER_BUZZARD  | 
 > VEHICLE_WEAPON_PLAYER_HUNTER | 
 > VEHICLE_WEAPON_PLAYER_LAZER | 
-> VEHICLE_WEAPON_SEARCHLIGHT | The searchlight in Police Maverick, Buzzard and some other Helicopters. 
-> VEHICLE_WEAPON_WATER_CANNON | Used in the Fire Truck.
-> VEHICLE_WEAPON_RADAR | The Radar in boats?
+> VEHICLE_WEAPON_SEARCHLIGHT | Le projecteur dans Police Maverick, Buzzard et quelques autres hélicoptères. 
+> VEHICLE_WEAPON_WATER_CANNON | Utilisé dans le camion de pompiers.
+> VEHICLE_WEAPON_RADAR | Le radar dans les bateaux?
 > VEHICLE_WEAPON_DUNE | 
-> VEHICLE_WEAPON_NOSE_TURRET_VALKYRIE | The turret in the nose of the Valkyrie.
+> VEHICLE_WEAPON_NOSE_TURRET_VALKYRIE | La tourelle dans le nez de la Valkyrie.
 > VEHICLE_WEAPON_TURRET_VALKYRIE | 
-> VEHICLE_WEAPON_TURRET_TECHNICAL | Technical's turret.
+> VEHICLE_WEAPON_TURRET_TECHNICAL | Tourelle technique.
 > VEHICLE_WEAPON_PLAYER_SAVAGE | 
-> VEHICLE_WEAPON_TURRET_INSURGENT | The turret of Insurgent Pick-Up.
+> VEHICLE_WEAPON_TURRET_INSURGENT | La tourelle de ramassage des insurgés.
 > 
 > ### WeaponSeats
-> The seat number that controls the weapon. 
-> Use 0 there's no weapon set.
+> Le numéro de siège qui contrôle l'arme.
+> Utilisez 0, il n'y a pas d'arme.
 > 
-> Values: 0 - 8. 
-> 0 is the driver's seat.
+> Valeurs: 0 - 8.  
+> 0 est le siège du conducteur.
 > 
 > #### fTurretSpeed 
-> * Firing speed of the turret.
+> * Vitesse de tir de la tourelle.
 > #### fTurretPitchMin
 > #### fTurretPitchMax
 > #### fTurretCamPitchMin
@@ -550,7 +550,7 @@ Bateaux exclus.
 > 
 > ### 2.5. CSubmarineHandlingData
 > ---
-> Controls the Submersible Handling. 
+> Contrôle la manipulation submersible.
 > 
 > #### fPitchMult
 > #### fPitchAngle
@@ -564,7 +564,7 @@ Bateaux exclus.
 > 
 > ### 2.6. CTrailerHandlingData
 > ---
-> Handling of the Trailers.
+> Manipulation des remorques.
 > 
 > #### fAttachLimitPitch
 > #### fAttachLimitRoll
@@ -575,7 +575,7 @@ Bateaux exclus.
 > #### fAttachedMaxPenetration
 > #### fAttachRaiseZ
 > #### fPosConstraintMassRatio
-> * Make trailer appear either heavier or lighter than the towing vehicle without changing the real mass.
+> * Faites en sorte que la remorque soit plus lourde ou plus légère que le véhicule tracteur sans modifier la masse réelle.
 > 
 > ### 2.7. CCarHandlingData
 > ---
@@ -586,11 +586,11 @@ Bateaux exclus.
 > ### 2.8. CBaseSubHandlingData
 > ---
 > 
-> Used by the Light Rail Vehicle.
+> Utilisé par le véhicule léger sur rail.
 > 
 > ### 2.9. CSeaPlaneHandlingData
 > 
-> Dodo's handling.
+> La manipulation de Dodo.
 > 
 > #### fLeftPontoonComponentId
 > #### fRightPontoonComponentId
@@ -606,7 +606,8 @@ Bateaux exclus.
 > ---
 > ---
 > #### fWeaponDamageScaledToVehHealthMult
-> * Used by the Rhino.
+> * Utilisé par le rhinocéros.
 > ---
 > ---
-> ### This thread is not 100% completed. Please help me in completing it.
+> ### CE FIL N'EST PAS TERMINÉ À 100%. S'IL VOUS PLAÎT AIDEZ-MOI À LE COMPLÉTER.
+
