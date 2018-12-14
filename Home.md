@@ -1,10 +1,12 @@
-> ## What is the Handling.meta?
-> Handling.meta is a file in GTA V, like in previous GTA games, controls the handling and physics of vehicles.
+> ## Qu'est-ce que le Handling.meta?
+> Handling.meta est un fichier dans GTA V, comme dans les jeux précédents de GTA, contrôle la manipulation et la physique des véhicules. 
+Situé dans xxxx \ common \ data.
 > Located in xxxx\common\data.
 > 
-> Examples: 
-> * Grand Theft Auto V\mods\update\update.rpf\common\data
-> * Grand Theft Auto V\mods\update\x64\dlcpacks\mpbiker\dlc.rpf\common\data
+> Exemples:
+
+Grand Theft Auto V \ mods \ update \ update.rpf \ common \ data
+Grand Theft Auto V \ mods \ update \ x64 \ dlcpacks \ mpbiker \ dlc.rpf \ common \ data
 >  
 > #### This can be useful for new modders who have trouble understanding the parameters.
 > 
