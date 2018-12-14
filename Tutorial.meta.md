@@ -109,39 +109,39 @@ Bateaux exclus.
 > ### fClutchChangeRateScaleDownShift
 > CMultiplicateur de vitesse d'embrayage en **rétrogradation**.
 > 
-> * Bigger numbers = faster shifts
+> * Plus grand nombre = changements plus rapides.
 > ### InitialDriveMaxFlatVel
 > 
-> This determines the vehicle speed at redline in the top gear (*not the show*). 
+> Cela détermine la vitesse du véhicule à la ligne rouge dans la vitesse supérieure (*pas le spectacle*). 
 > 
-> **Setting this value DOES NOT guarantee the vehicle will reach the given speed.** 
-> * Multiply the number in the file by 0-82 to get the speed in mph. 
-> * Multiply by 1.32 to get the speed in kph.
+> **Le réglage de cette valeur NE GARANTIT PAS que le véhicule atteindra la vitesse donnée.** 
+> * Multipliez le nombre dans le fichier par 0-82 pour obtenir la vitesse en mph.. 
+> * Multipliez par 1,32 pour obtenir la vitesse en km/h.
 > 
-> Values: 0.00 and above.
+> Valeurs: 0.00 et plus.
 > 
 > ### fBrakeForce
-> Obvious one. Multiplies the game's calculation of deceleration. 
-> * Bigger numbers = harder braking.
+> Un évident. Multiplie le calcul de décélération du jeu. 
+> * Plus grand nombre = freinage plus difficile.
 > 
-> Values: 0.01 - 2.0 and above. 
-> * 1.0 uses brake force calculation unmodified.
+> Valeurs: 0.01 - 2.0 et plus. 
+> * 1.0 utilise le calcul de la force de freinage non modifié.
 > 
 > ### fBrakeBiasFront
-> This line controls the distribution of braking force between the front and rear axles.
+> Cette ligne contrôle la répartition de la force de freinage entre les essieux avant et arrière.
 > 
-> Values: 
-> Similar to fDriveBiasFront, 
-> * 0.0 means the rear axle only receives brake force. 
-> * 1.0 means the front axle only receives brake force. 
-> * 0.5 gives both axles equal brake force. 
-> * Values between 0.01 and 0.49 means the rear axle will receive more brake force.
-> * Values between 0.51 and 0.99 means the front axles will receive more brake force than the rear.
+> Valeurs: 
+> similaire à fDriveBiasFront, 
+> * 0.0 signifie que l'essieu arrière ne reçoit que la force de freinage. 
+> * 1.0 signifie que l'essieu avant ne reçoit que la force de freinage. 
+> * 0.5 donne aux deux essieux une force de freinage égale. 
+> * Des valeurs comprises entre 0,01 et 0,49 signifient que l'essieu arrière recevra plus de force de freinage.
+> * Des valeurs comprises entre 0,51 et 0,99 signifient que les essieux avant recevront plus de force de freinage que les essieux arrière.
 > 
 > ### fHandBrakeForce
-> *Another* obvious one. Braking power of the handbrake. 
-> * Bigger numbers = harder braking.
-> Values: 0.o or above. 
+> *Un autre évident. Puissance de freinage du frein à main. 
+> * Plus grand nombre = freinage plus difficile. 
+> Valeurs: 0.0 ou plus.
 > 
 > ### fSteeringLock
 > This multiplies the game's calculation of the **angle of the steer wheel** will turn while at full turn. 
