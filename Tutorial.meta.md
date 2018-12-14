@@ -26,25 +26,26 @@ Exemples:
 > 
 > ### fMass
 > 
-> The weight of the vehicle. Values should be given in Kilograms. 
-> * Used when the vehicle collides with another vehicle or a non-static object. 
+> Le poids du véhicule Les valeurs doivent être exprimées en kilogrammes.
+> * Utilisé lorsque le véhicule entre en collision avec un autre véhicule ou un objet non statique. 
 > 
 > ### fInitialDragCoeff
 > 
-> Sets the drag coefficient of the vehicle. Increase to simulate aerodynamic drag.
+> Définit le coefficient de traînée du véhicule. Augmenter pour simuler la traînée aérodynamique.
 > 
-> * Value: 10-120
+> * Valeur: 10-120
 > 
 > ### fPercentSubmerged
 > 
-> The percentage of the vehicle's "floating height" after it falls into the water, before sinking.
+> Le pourcentage de la "hauteur de flottement" du véhicule après sa chute dans l'eau, avant de sombrer.
 > 
-> * Default - 85% for vanilla, land vehicles. The value will stop sinking the vehicle to float for a moment before sinking.
+> * Par défaut - 85% pour les véhicules terrestres à la vanille. La valeur arrêtera de faire sombrer le véhicule pour qu'il flotte pendant un moment avant de couler. 
+Bateaux exclus.
 > Boats excluded.
 > 
-> * Value: Any percentage. Should be given in decimal. 
-> Example: 0.70 (70%)
-> * An invalid number will cause the vehicle to sink without the driver drowning.
+> * Valeur: N'importe quel pourcentage. Devrait être donné en décimal. 
+> Exemple: 0,70 (70%)
+> * Un numéro invalide fera couler le véhicule sans que le conducteur ne se noie.
 > 
 > ### vecCentreOfMassOffset
 > 
