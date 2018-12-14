@@ -58,43 +58,42 @@ Bateaux exclus.
 > * Z: -10,0 à 10,0. Les valeurs positives déplacent le centre de gravité vers le **haut**. 
 > 
 > ### vecInertiaMultiplier
-> *I have no idea what this means, if someone knows, please let me know.*
+> *Je n'ai aucune idée de ce que cela signifie, si quelqu'un sait, s'il vous plaît faites le moi savoir.*
 > 
-> Values:
-> X:  -10.0 to 10.0.
-> Y:  -10.0 to 10.0.
-> Z:  -10.0 to 10.0.
+> Valeurs:
+> X:  -10.0 à 10.0.
+> Y:  -10.0 à 10.0.
+> Z:  -10.0 à 10.0.
 > 
 > --- 
 > ## 1.2. Transmission
 > ---
-> These values represent the vehicle's **straight line** performance. 
+> Ces valeurs représentent la performance en *ligne droite* du véhicule .. 
 > 
 > ---
 > ### fDriveBiasFront
 > 
-> This is used to determine whether a vehicle is front, rear, or four wheel drive.
-> *Thanks for @FoxtrotDelta for telling me about this value.*
+> Ceci est utilisé pour déterminer si un véhicule est à traction avant, arrière ou à quatre roues. 
 > 
-> Values: 
-> * 0.0 means that the vehicle is rear wheel drive. 
-> * 1.0 means that the vehicle is front wheel drive. 
-> * Any value between 0.01 and 0.99 is four wheel drive. 
-> * 0.5 give both front and rear axles equal force, being the perfect 4WD.
+> Valeurs: 
+> * 0.0 signifie que le véhicule est à propulsion.
+> * 1.0 signifie que le véhicule est à traction avant. 
+> * Toute valeur comprise entre 0,01 et 0,99 correspond au mode quatre roues motrices. 
+> * 0.5 donne une force égale aux essieux avant et arrière, en 4 roues motrices parfaites.
 > 
 > ### nInitialDriveGears
 > 
-> Obviously, this line determines how many forward speeds/gears a vehicle's transmission contains.
+> Évidemment, cette ligne détermine le nombre de vitesses / vitesses avant que contient la transmission d'un véhicule.
 > 
-> Values: 1 or more.
+> Valeurs: 1 ou plus.
 > 
 > ### fInitialDriveForce
-> This modifies the game's calculation of drive force (from the output of the transmission).
+> Ceci modifie le calcul de la force motrice du jeu (à partir de la sortie de la transmission).
 > 
-> Values: 0.01 - 2.0 and *above*. 
-> * 1.0 uses drive force calculation unmodified. 
-> * Values less than 1.0 will in effect give the vehicle less drive force. 
-> * Values greater than 1.0 will produce more drive force. 
+> Valeurs: 0.01 - 2.0 et *plus*. 
+> * 1.0 utilise le calcul de la force motrice non modifié. 
+> * Des valeurs inférieures à 1.0 donneront au véhicule moins de force motrice. 
+> * Les valeurs supérieures à 1.0 produiront plus de force motrice. 
 > 
 > ### fDriveInertia
 > Describes how fast an engine will rev. 
